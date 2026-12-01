@@ -188,7 +188,7 @@ I've documented the complete hands-on practical guide, including:
 
 👉 **Read the complete hands-on practical article here:**
 
-[Add Your Article Link Here](https://builder.aws.com/content/3MrzWzxniF7HuG1ygXfCEXTflZm/host-a-static-website-on-aws-s3-using-terraform-a-beginner-friendly-hands-on-project)
+[Guide : Step-by-Step](https://builder.aws.com/content/3MrzWzxniF7HuG1ygXfCEXTflZm/host-a-static-website-on-aws-s3-using-terraform-a-beginner-friendly-hands-on-project)
 
 ## 🎯 Key Learning Outcomes
 
